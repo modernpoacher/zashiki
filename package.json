@@ -30,9 +30,9 @@
     "dotenv": "^18.0.10",
     "joi": "^18.3.2",
     "nconf": "^0.13.0",
-    "shinkansen-rails": "1.1.201",
-    "shinkansen-signals": "1.2.196",
-    "shinkansen-transmission": "2.5.170"
+    "shinkansen-rails": "1.1.202",
+    "shinkansen-signals": "1.2.197",
+    "shinkansen-transmission": "2.5.171"
   },
   "devDependencies": {
     "@sequencemedia/eslint-config-standard": "0.4.9",
