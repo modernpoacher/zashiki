@@ -30,12 +30,12 @@
     "dotenv": "^18.0.10",
     "joi": "^18.3.2",
     "nconf": "^0.13.0",
-    "shinkansen-rails": "1.1.204",
-    "shinkansen-signals": "1.2.199",
+    "shinkansen-rails": "1.1.205",
+    "shinkansen-signals": "1.2.200",
     "shinkansen-transmission": "2.5.173"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.11",
+    "@sequencemedia/eslint-config-standard": "0.4.12",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
     "chai": "^6.3.0",
