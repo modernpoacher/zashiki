@@ -30,8 +30,8 @@
     "dotenv": "^18.0.10",
     "joi": "^18.3.2",
     "nconf": "^0.13.0",
-    "shinkansen-rails": "1.1.207",
-    "shinkansen-signals": "1.2.202",
+    "shinkansen-rails": "1.1.208",
+    "shinkansen-signals": "1.2.203",
     "shinkansen-transmission": "2.5.173"
   },
   "devDependencies": {
@@ -40,7 +40,7 @@
     "@types/mocha": "^10.0.10",
     "chai": "^6.3.0",
     "cross-env": "^10.1.0",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7",
     "mocha": "^12.0.3"
