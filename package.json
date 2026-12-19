@@ -1,6 +1,6 @@
 {
   "name": "@modernpoacher/zashiki",
-  "version": "1.5.200",
+  "version": "1.5.201",
   "description": "Zashiki",
   "main": "./src/index.mjs",
   "type": "module",
